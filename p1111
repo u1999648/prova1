@@ -1,2 +1,4 @@
 public class Patata {
+  public int count();
+
 }
